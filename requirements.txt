@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+librosa
+numpy
+scipy
+soundfile
+matplotlib
+SpeechRecognition
+# Optional: install this for improved transcription quality and offline support.
+# faster-whisper
